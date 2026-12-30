@@ -13,8 +13,8 @@ plugins {
 // uploaded to Play.
 val debugKeystore = System.getenv("COMPASSMAP_DEBUG_KEYSTORE")
 val releaseKeystore = System.getenv("COMPASSMAP_KEYSTORE_PATH")
-val hasDebugKey = debugKeystore != null && java.io.File(debugKeystore).exists()
-val hasReleaseKey = releaseKeystore != null && java.io.File(releaseKeystore).exists()
+val hasDebugKey = debugKeystore != null && file(debugKeystore).exists()
+val hasReleaseKey = releaseKeystore != null && file(releaseKeystore).exists()
 
 android {
     // Same package id as the Java app: install-over keeps spots/settings.
